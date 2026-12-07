@@ -4,6 +4,7 @@
 I am a Mexican
 
 # ⭐ Main Tools and Skills
+I work like a wage slave
 
 # 🌌 Featured Projects
 
@@ -30,6 +31,14 @@ Technology
 👉 Fully working DEMO: https://shivertruco.github.io/RPG_Videogame/
 
 👉 Repo: https://github.com/shivertruco/RPG_Videogame 
+
+# 🌙 Additional Projects
+
+| Project                  | Focus                                          | Tools used                          |
+| ------------------------ |:----------------------------------------------:| -----------------------------------:|
+| WIP.                     | ???                                            |   ???                               |
+| WIP.                     | ???                                            |   ???                               |
+| WIP.                     | ???                                            |   ???                               |
 
 <!--
 **shivertruco/shivertruco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
