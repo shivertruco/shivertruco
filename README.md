@@ -1,4 +1,4 @@
-## Hi there my name is Arturo Albarrán Rodríguez -MSc in Finance student at Waseda Business School and aspiring finance professional 👋
+## Hi there my name is Arturo -MSc in Finance student at Waseda Business School and aspiring finance professional 👋
 
 https://shivertruco.github.io/RPG_Videogame/
 
