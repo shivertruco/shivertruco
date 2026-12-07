@@ -29,7 +29,7 @@ Technology
 
 👉 Fully working DEMO: https://shivertruco.github.io/RPG_Videogame/
 
-👉 Repository: 
+👉 Repo: https://github.com/shivertruco/RPG_Videogame 
 
 <!--
 **shivertruco/shivertruco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
