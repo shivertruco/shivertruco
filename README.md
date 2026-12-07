@@ -7,6 +7,7 @@ One of my earliest introductions to coding as a whole were Unity and Visual Stud
 - The project got awarded 1st place by the Mexican University ITAM in the 2018 edition of the contest DINAMITAM.
 - The game features branching dialogue paths using Inky.
 - I built the game for html and compiled it here on Git Hub, so you can test it and play it yourself!
+- This game was only done with educational purposes in mind and is not meant to be monetized in any way.
 
 Controls:
 - Use the key arrows or the classic awsd key configuration to move.
@@ -15,7 +16,7 @@ Controls:
 - Click to interact with signs and stores.
 
 Technology
-C# | Udemy | HTML | Visual Studio Code
+`C#` `Udemy`  `HTML`  `Visual Studio Code` 
 
 👉 Fully working DEMO: https://shivertruco.github.io/RPG_Videogame/
 
