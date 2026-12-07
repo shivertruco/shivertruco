@@ -1,4 +1,4 @@
-## Hi there my name is Arturo Albarrán Rodríguez -MSc in Finance student at Waseda Business School and aspiring CFA Level 2 candidate 👋
+## Hi there my name is Arturo Albarrán Rodríguez -MSc in Finance student at Waseda Business School and aspiring finance professional 👋
 
 <!--
 **shivertruco/shivertruco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
