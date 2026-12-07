@@ -1,9 +1,20 @@
 ## Hi there my name is Arturo -MSc in Finance student at Waseda Business School and aspiring finance professional 👋
-### Header or something idk
+### 🔹 DEMO to my RPG Video Game:
+One of my earliest introductions to coding as a whole were Unity and Visual Studio Code using the C# language. I learned how to code thanks to tutorials from Udemy and my previous interest on game design helped me create the sprite based assets used on this game.
 
-anyways:
+- I do not own any of the music or sound effects used in this project.
+- I made all the visual assets of the video game (animations, sprites, visual effects, etc).
+- The project got awarded 1st place by the Mexican University ITAM in the 2018 edition of the contest DINAMITAM.
+- The game features branching dialogue paths using Inky.
+- I built the game for html and compiled it here on Git Hub, so you can test it and play it yourself!
 
-👉 Repo: https://shivertruco.github.io/RPG_Videogame/
+Controls:
+- Use the key arrows or the classic awsd key configuration to move.
+- Interact with branching dialogue by using the space bar.
+- Use x to toggle the menu.
+- Click to interact with signs and stores.
+
+👉 Fully working DEMO: https://shivertruco.github.io/RPG_Videogame/
 
 <!--
 **shivertruco/shivertruco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
