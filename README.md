@@ -1,6 +1,11 @@
 ## Hi there my name is Arturo -MSc in Finance student at Waseda Business School and aspiring finance professional 👋
 
-# Featured Projects
+# 🔭 About Me
+I am a Mexican
+
+# ⭐ Main Tools and Skills
+
+# 🌌 Featured Projects
 
 ### 🔹 DEMO to my RPG Video Game:
 One of my earliest introductions to coding as a whole were Unity and Visual Studio Code using the C# language. I learned how to code thanks to tutorials from Udemy and my previous interest on game design helped me create the sprite based assets used on this game.
