@@ -28,7 +28,8 @@ Technology
 `C#` `Udemy`  `HTML`  `Visual Studio Code` 
 
 👉 Fully working DEMO: https://shivertruco.github.io/RPG_Videogame/
-👉 Repository: https://shivertruco.github.io/RPG_Videogame/
+
+👉 Repository: 
 
 <!--
 **shivertruco/shivertruco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
