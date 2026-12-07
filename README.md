@@ -16,6 +16,7 @@ Controls:
 - Click to interact with signs and stores.
 
 Technology
+
 `C#` `Udemy`  `HTML`  `Visual Studio Code` 
 
 👉 Fully working DEMO: https://shivertruco.github.io/RPG_Videogame/
