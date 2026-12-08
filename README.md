@@ -1,10 +1,15 @@
 ## Hi there my name is Arturo -MSc in Finance student at Waseda Business School and aspiring finance professional 👋
 
 # 🔭 About Me
-I am a Mexican.
+I am a Mexican grad school student living in Tokyo and interested in both, Finance and Data Science. I enjoy combining data solutions, statistics and finance to solve my day to day challenges.
+
+I have hands on experience thanks to my internships in Santander and Mitsubishi Fuso, in roles in which I used data to gather insights, apply statistical tests, and present results through Business Intelligence Dashboards.
 
 # ⭐ Main Tools and Skills
-I work like a wage slave.
+
+Data & Analytics
+
+`SQL` `Java` `HTML` `Python` `Visual Studio Code` `C#` `R` `Excel VBA` `Unity` `Tableau` `Power BI` `Microsoft Excel`
 
 # 🌌 Featured Projects
 
