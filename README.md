@@ -1,10 +1,10 @@
 ## Hi there my name is Arturo -MSc in Finance student at Waseda Business School and aspiring finance professional 👋
 
 # 🔭 About Me
-I am a Mexican
+I am a Mexican.
 
 # ⭐ Main Tools and Skills
-I work like a wage slave
+I work like a wage slave.
 
 # 🌌 Featured Projects
 
