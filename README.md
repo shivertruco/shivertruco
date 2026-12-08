@@ -36,9 +36,9 @@ Technology
 
 | Project                  | Focus                                          | Tools used                          |
 | ------------------------ |:----------------------------------------------:| -----------------------------------:|
-| WIP.                     | ???                                            |   ???                               |
-| WIP.                     | ???                                            |   ???                               |
-| WIP.                     | ???                                            |   ???                               |
+| https://github.com/shivertruco/SignLanguageOCR | Computer vision on hand sign language. A simple machine learning project. | `OCR` `Computer Vision` `Random Forest` `Machine Learning` `Sign Language`|
+| https://github.com/shivertruco/StadiumsAnalysis | Project aimed at using Two Way Fixed Effects to determine the effects on housing prices by opening a stadium in a ZIP code | `TWFE` `Callaway and Sant'anna` `Staggered Fixed Effects` |
+| https://github.com/shivertruco/Capstone| Capstone project for the IBM corusera professional data science class| `Data Science` |
 
 <!--
 **shivertruco/shivertruco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
